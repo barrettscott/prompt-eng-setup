@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" width="920" height="240" role="img"><title>Udemy Resources menu with Course Setup Guide and prompt-eng.zip. Choose the ZIP to download the course files.</title>
+<rect x="1" y="1" width="918" height="238" rx="20" fill="#0b151c" stroke="#34505f" stroke-width="1.4"/>
+<rect x="25" y="23" width="407" height="194" rx="14" fill="#f5f3fe" stroke="none" stroke-width="1.4"/>
+<rect x="45" y="38" width="180" height="43" rx="8" fill="#eee8ff" stroke="#7044b5" stroke-width="1.4"/>
+<path d="M60 51h9l4 4h9v13H60Z" stroke="#6530ad" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="92" y="66" fill="#532897" font-size="19" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Resources</text>
+<path d="M197 56l6 6 6 -6" stroke="#6530ad" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="44" y="89" width="370" height="112" rx="9" fill="#ffffff" stroke="#d6d1df" stroke-width="1.4"/>
+<path d="M65 107h-5v18h18v-6 M69 106h10v10 M79 106l-12 12" stroke="#58536b" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="96" y="123" fill="#2b2836" font-size="20" font-weight="400" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Course Setup Guide</text>
+<rect x="49" y="144" width="360" height="51" rx="7" fill="#d8f7ef" stroke="#127969" stroke-width="2.5"/>
+<path d="M70 156v14m-6 -6l6 6 6 -6m-15 9v5h18v-5" stroke="#10574f" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="96" y="176" fill="#123c36" font-size="20" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">prompt-eng.zip</text>
+<text x="492" y="70" fill="#f3f8fc" font-size="28" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Udemy</text>
+<path d="M435 116H475m-7 -7l7 7 -7 7" stroke="#b6cbd6" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="493" y="123" fill="#b6cbd6" font-size="22" font-weight="400" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Opens this guide on GitHub</text>
+<path d="M435 170H475m-7 -7l7 7 -7 7" stroke="#73e5ce" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="493" y="177" fill="#73e5ce" font-size="22" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Downloads the course files</text>
+</svg>

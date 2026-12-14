@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 211" width="920" height="211" role="img"><title>Downloads contains prompt-eng.zip. Move the file here if it downloaded to another folder.</title>
+<rect x="1" y="1" width="918" height="209" rx="20" fill="#0b151c" stroke="#34505f" stroke-width="1.4"/>
+<path d="M38 40h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M38 48h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="87" y="59" fill="#f3f8fc" font-size="25" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Downloads</text>
+<path d="M53 78v51q0 8 8 8h40" stroke="#34505f" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="116" y="99" width="490" height="76" rx="12" fill="#123733" stroke="#73e5ce" stroke-width="2"/>
+<path d="M144 116h22l10 10v32h-32z M166 116v10h10" stroke="#ffbf7c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="156" y="118" width="4" height="5" rx="0" fill="#ffbf7c" stroke="none" stroke-width="1.4"/>
+<rect x="160" y="123" width="4" height="5" rx="0" fill="#ffbf7c" stroke="none" stroke-width="1.4"/>
+<rect x="156" y="128" width="4" height="5" rx="0" fill="#ffbf7c" stroke="none" stroke-width="1.4"/>
+<rect x="160" y="133" width="4" height="5" rx="0" fill="#ffbf7c" stroke="none" stroke-width="1.4"/>
+<rect x="156" y="138" width="4" height="5" rx="0" fill="#ffbf7c" stroke="none" stroke-width="1.4"/>
+<rect x="155" y="143" width="10" height="8" rx="1" fill="#ffbf7c" stroke="none" stroke-width="1.4"/>
+<text x="202" y="146" fill="#f3f8fc" font-size="28" font-weight="500" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">prompt-eng.zip</text>
+<circle cx="562" cy="137" r="16" fill="#73e5ce"/>
+<path d="M554 137l6 6 10 -12" stroke="#0b151c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,325 +1,223 @@
 # Prompt Engineering Course Setup Guide
 
-<br>
+Use this guide to run the course notebooks on your own computer. By the end, you’ll have JupyterLab open in your browser with the first notebook ready to run.
 
-![Download from Resources tab](images/course-setup-link.png)
+**Already set up?** Open [Daily Start](DAILY-START.md) for the three commands you’ll use each time.
 
-<br>
+If you’re only watching the videos or using a lab inside Udemy, you can skip local setup. You won’t need an OpenAI API key for the steps on this page.
 
-## Local Setup Is Optional 🆕
+## Follow along with the videos
 
-You don't need to install anything or get an API key to take this course. Watching the lectures is enough to learn how to write effective prompts — you'll see the code, outputs, and explanations on screen either way.
+Keep this page open beside the video. Copy the commands from here and paste them into your terminal.
 
-<br>
+| Video | Where to follow along |
+| --- | --- |
+| 1 · Get the Course Files | [Open your terminal](#step-1-open-your-terminal) and [download the files](#step-2-download-course-materials) |
+| 2 · Install Conda | [Check whether you already have Conda](#step-3-install-conda) |
+| 3 · Create the Environment and Launch JupyterLab | [Create the environment](#step-4-create-your-course-environment) and [open JupyterLab](#step-5-launch-jupyterlab) |
+| 4 · Daily Start and Stop | [Shut down and start again](DAILY-START.md) |
 
-## Which Path Is Right For You? 🆕
-
-- **🎥 Watch only** — Skip this guide entirely. No setup, no API key required.
-
-- **🟣 Watch + run in the Udemy In-Course Labs** (Personal Plan, Udemy Business, or Udemy Business Pro) — The notebooks are included as in-course labs — a browser-based environment that opens during each video. No local install needed.
-
-- **💻 Watch + run locally (this guide)** — 3 videos, about an hour:
-  1. Course Setup Guide (this document)
-  2. M01A: Setup Test
-  3. M01B: OpenAI Setup
-
-  Set aside about an hour, more if you're new to Python or JupyterLab.
-
-<br>
-
-## What We're Setting Up
-
-Before we start, here's what we'll install:
-
-- **Conda**: Manages Python and course tools
-- **JupyterLab**: Where you'll write and run AI code (opens in your web browser)
-- **OpenAI Python library**: For API calls
-  
-<br>
-
-## System Requirements
-
-- 🍎 **macOS**: 12.1+ for Apple Silicon; Intel Macs can use the last available Intel installer
-- 🪟 **Windows**: 10 version 1809+ (October 2018 Update) or later
-- 🐧 **Linux**: Ubuntu 20.04+, Red Hat/AlmaLinux/Rocky Linux 8+, or equivalent
-- **Disk Space**: 2GB free
-- **Internet**: Required for downloads
-
-<br>
-
-## Before You Begin
-
-**Important**: Follow these steps in order! Each step depends on the previous one.
-
-<br>
+**Before you begin**, follow Steps 1–5 in order. You’ll need an internet connection for the downloads. You can pause the video while the packages install.
 
 ## Step 1: Open Your Terminal
 
-**🍎 macOS - Terminal**:
+![Mac — press Command + Space, type Terminal and press Return. Windows — press the Windows key, type PowerShell and press Enter. Linux — open Terminal from your applications menu.](images/open-terminal.svg)
 
-1. Press `Cmd + Space` to open Spotlight search
-2. Type "Terminal"
-3. Press Enter
-
-**🪟 Windows - PowerShell**:
-
-1. Press the `Windows key` on your keyboard
-2. Type "PowerShell"
-3. Press Enter
-
-**🐧 Linux - Terminal**:
-
-1. Press `Ctrl + Alt + T` (most distributions)
-2. Or search for "Terminal" in your application menu
-
-<br>
+Leave that window open. When you see separate command blocks, use only the one for your computer.
 
 ## Step 2: Download Course Materials
 
-Download `prompt-eng.zip` from the Resources tab:
+Go back to the setup lesson in Udemy. Open **Resources** and choose **prompt-eng.zip**. The other link, **Course Setup Guide**, brings you back here.
 
-![Download from Resources tab](images/download-resources-pe.png)
+![In the Udemy Resources menu, Course Setup Guide opens this page and prompt-eng.zip downloads the files.](images/resources.svg)
 
-<br>
+### Check Downloads
 
-Run the commands below to create a `courses` folder and extract the course files into this folder:
+![The Downloads folder should contain prompt-eng.zip.](images/downloads.svg)
 
-![Terminal commands to unzip files](images/dir_path.png)
+If your browser saved `prompt-eng.zip` somewhere else, move it to **Downloads** before running the commands below.
 
-<br>
+### Put the files in your course folder
 
-**🍎 macOS & 🐧 Linux**:
+If you already have a working copy in `courses/prompt-eng`, keep it. Skip the extraction commands and [check for Conda](#step-3-install-conda).
+
+Copy the whole block for your computer, paste it into the terminal and press Enter. This creates a folder called `courses` in your home folder, unpacks the ZIP and takes you into `prompt-eng`.
+
+**macOS or Linux**
+
 ```bash
 mkdir -p ~/courses
-
 cd ~/courses
-
 unzip ~/Downloads/prompt-eng.zip
-
 cd prompt-eng
 ```
 
-**🪟 Windows**:
+**Windows PowerShell**
+
 ```powershell
 cd "$env:USERPROFILE"
-
 mkdir -Force courses
-
 cd courses
-
-Expand-Archive -Path "$env:USERPROFILE\Downloads\prompt-eng.zip" -DestinationPath . -Force
-
+Expand-Archive -Path "$env:USERPROFILE\Downloads\prompt-eng.zip" -DestinationPath .
 cd prompt-eng
 ```
 
-<br>
+### Check your folder
 
-![Directory Path](images/dir_path2.png)
+List the files in your current folder. Use the command for your computer.
 
-<br>
+**macOS or Linux**
 
-**Your folder structure should look like this**:
+```text
+ls
+```
 
-![Folder structure](images/folder-structure.png)
+**Windows PowerShell**
 
-<br>
+```powershell
+dir
+```
+
+Look for **six module folders** and **`environment.yml`** together. Other files may be present too.
+
+![Your home folder contains courses, then prompt-eng. Inside prompt-eng are M01_Setup through M06_Function_Calling and environment.yml.](images/course-folders.svg)
+
+If you see another `prompt-eng` folder instead, check where the ZIP was unpacked. The commands below assume the path is `courses/prompt-eng/environment.yml` inside your home folder.
 
 ## Step 3: Install Conda
 
-Conda installs Python and manages all the libraries we'll need for the course.
+Conda sets up Python and the packages for this course. Check for it before installing anything.
 
-**Check if Conda is already installed (all platforms)**:
-```bash
+```text
 conda --version
 ```
 
-✅ **If you see something like `conda 23.1.0`, skip to Step 4!**
+![Example of conda --version returning conda 25.11.1.](images/conda-version.svg)
 
+**See a version number?** You already have Conda. Your number can differ from the one in the video. [Go to Step 4](#step-4-create-your-course-environment).
 
-### If Conda is NOT Installed:
+**Command not found or not recognized?** If you installed Conda before, [check your terminal](#my-terminal-cant-find-conda) first.
 
-**🍎 macOS**:
+### Install Miniconda if needed
 
-1. Go to the <a href="https://docs.conda.io/en/latest/miniconda.html" target="_blank">Miniconda download page</a>
-2. **Apple Silicon (M1/M2/M3/M4)**: Download "Miniconda3 macOS Apple M1 64-bit pkg"
-3. **Intel Macs**: The Intel installer is no longer listed on the main page — use this direct installer link: <a href="https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.pkg" target="_blank">Miniconda3-latest-MacOSX-x86_64.pkg</a>
-4. Double-click downloaded file, follow installation steps
-5. Close Terminal completely and reopen it
+Miniconda includes Conda. Follow the download and installation instructions for your computer.
 
-**🪟 Windows**:
+[Miniconda for Linux](https://www.anaconda.com/docs/getting-started/miniconda/install/linux-install)  ·  [Miniconda for Windows](https://www.anaconda.com/docs/getting-started/miniconda/install/windows-gui-install)  ·  [Miniconda for macOS](https://www.anaconda.com/docs/getting-started/miniconda/install/mac-gui-install)
 
-1. Go to the <a href="https://www.anaconda.com/docs/getting-started/miniconda/install/windows-gui-install" target="_blank">Miniconda Windows installer page</a> and follow the instructions there to download the **Windows 64-Bit Graphical Installer**
-2. Run installer, accept defaults until "Advanced Installation Options"
-3. **Important**: Check both boxes:
-   - ☑️ "Add Miniconda3 to my PATH environment variable" **(We're checking this box so `conda` works directly in PowerShell throughout the course — the installer labels this "not recommended," but we are doing it on purpose for a simpler workflow.)**
-   - ☑️ "Register Miniconda3 as my default Python 3.x"
-4. Complete installation, close PowerShell completely and reopen it
+**When the installer finishes**
 
-**🐧 Linux**:
+| Your computer | What to do next |
+| --- | --- |
+| **Linux** | Allow the installer to initialize your shell. Close Terminal and reopen it. |
+| **Windows** | Open **Anaconda Prompt** from Start. Run the command below once. Then close and reopen **PowerShell**. |
+| **Mac** | Quit Terminal completely and reopen it. |
 
-1. Download installer:
-```bash
-   wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
-```
-2. Run installer:
-```bash
-   bash Miniconda3-latest-Linux-x86_64.sh
-```
-3. Accept license, choose install location (default is fine)
-4. When asked "Do you wish the installer to initialize Miniconda3?", type `yes`
-5. Close terminal and reopen it
+**Windows only** · Run this in Anaconda Prompt to enable Conda in PowerShell.
 
+~~~text
+conda init powershell
+~~~
 
-### ✅ Verify Installation (Everyone)
+In the new terminal window, check again.
 
-Before proceeding, close your terminal/PowerShell, reopen it, and run:
-```bash
+```text
 conda --version
 ```
 
-If you see a version number (e.g., `conda 24.1.2`), you are ready for Step 4!
-
-<br>
+Once you see a version number, continue.
 
 ## Step 4: Create Your Course Environment
 
-**Navigate to course folder**:
+### Go to the course folder
 
-**🍎 macOS & 🐧 Linux**:
+A new terminal window may open in your home folder. Use the command for your computer to get back to `prompt-eng`.
+
+**macOS or Linux**
+
 ```bash
 cd ~/courses/prompt-eng
 ```
 
-**🪟 Windows**:
+**Windows PowerShell**
+
 ```powershell
 cd "$env:USERPROFILE\courses\prompt-eng"
 ```
 
-<br>
+Run `ls` on macOS or Linux, or `dir` in Windows PowerShell. You should see `environment.yml` in the list. That file tells Conda which version of Python and which packages to install.
 
-**Create environment (5-15 minutes depending on internet speed)**:
-```bash
+### Create the environment once
+
+Use this same command on all three platforms.
+
+```text
 conda env create -f environment.yml
 ```
 
-*This installs Python 3.11 and all AI tools. Go grab a coffee!*
+The `-f` tells Conda to read the file that follows it. If Conda asks for confirmation, review the prompt before you continue.
 
-**What's being installed?**
+While it installs, here’s what you’re getting.
 
-- Python 3.11
-- JupyterLab
-- OpenAI Python SDK
-- python-dotenv (for API keys)
-- tiktoken (token counting)
-- requests (API calls)
+- **Python** runs the code in each notebook.
+- **JupyterLab** lets you open and run notebooks in your browser.
+- **The OpenAI Python SDK** lets your Python code call the OpenAI API.
 
-**If this fails**: Try `conda clean --all` then run the command again.
+Wait for the command prompt to return before continuing.
 
-<br>
+### Activate it and check
 
-**Activate your environment**:
-```bash
+```text
 conda activate prompt-eng
 ```
 
-**Verify it worked**:
-```bash
+Now list your environments.
+
+```text
 conda env list
 ```
 
-✅ You should see `prompt-eng` marked with an asterisk (*). Example output (paths vary by OS):
-```
-base                     /home/user/miniconda3
-prompt-eng            *  /home/user/miniconda3/envs/prompt-eng
-```
+Look for the **asterisk** on the **`prompt-eng`** row. That’s the active environment. The paths on your computer will be different.
 
-**Your terminal prompt should now show `(prompt-eng)` at the beginning.**
-
-<br>
+![Example terminal output with an asterisk beside prompt-eng.](images/active-environment.svg)
 
 ## Step 5: Launch JupyterLab
 
-**Start JupyterLab (all platforms)**:
-```bash
+```text
 jupyter lab
 ```
 
-### What Should Happen:
+JupyterLab opens in your browser. **Leave the terminal running** while you use the notebooks.
 
-- Your web browser should automatically open
-- You should see the JupyterLab interface
-- If it doesn't open automatically, look for a link like `http://localhost:8888/lab` in the terminal and **click the link**, or **copy and paste** it into your browser.
+In the file browser on the left, double-click **M01_Setup**. Then double-click **M01A_Setup_Test.ipynb**.
 
-<br>
+![In JupyterLab, open M01_Setup and then M01A_Setup_Test.ipynb.](images/first-notebook.svg)
 
-## 📍 What's Next
+**You’re ready for M01A.** Run the setup test with that lesson. M01B walks you through setting up an OpenAI API key if you plan to make API calls locally.
 
-In the next two videos, you'll:
+### Before you close the terminal
 
-1. **M01A**: Verify your Python environment and packages
-2. **M01B**: Create your OpenAI API key and `.env` file ($5 minimum — more than enough for this course)
+Open [Daily Start and Stop](DAILY-START.md) and bookmark it. Video 4 shows how to stop JupyterLab and start it again next time.
 
-<br>
+## Troubleshooting
 
-## 🔧 Troubleshooting
+### My terminal can't find Conda
 
-### "Command not found" / "not recognized" errors
+Close and reopen your terminal. On Windows, try `conda --version` in **Anaconda Prompt**. If it works there, run `conda init powershell` there, then reopen PowerShell. On Mac or Linux, check the shell initialization step in the [installation instructions](#step-3-install-conda).
 
-- Make sure you've activated your environment: `conda activate prompt-eng`
-- Close terminal/PowerShell completely and reopen it
-- Restart your computer
+### Conda can't find environment.yml
 
-### Environment creation failed
+Run `ls` on macOS or Linux, or `dir` in Windows PowerShell. If you don’t see `environment.yml` beside the module folders, [return to the course folder](#step-4-create-your-course-environment). Check where you unpacked the ZIP before trying again.
 
-- Run: `conda clean --all` then try again
-- Check disk space (2GB+) and internet connection
-- **🪟 Windows**: Disable antivirus temporarily if installation hangs
+### The environment already exists
 
-### Conda activate doesn't work
+Run `conda env list`. If `prompt-eng` is listed, [activate it](#activate-it-and-check) and try the setup test. You only need to create the environment once.
 
-- Close terminal and reopen it
-- Run `conda init zsh` (macOS) or `conda init bash` (Linux) or `conda init powershell` (Windows)
-- Close and reopen terminal again, then retry `conda activate prompt-eng`
+### JupyterLab didn't open in my browser
 
-### JupyterLab won't start
+Leave the terminal open. Find the local address that Jupyter printed and open it in a browser on the same computer. Keep the full address private.
 
-- Ensure environment is active (you should see `(prompt-eng)` in your prompt)
-- Check no other Jupyter instances are running
-- **Port busy?** Try running: `jupyter lab --port=8889`
+### A notebook can't import a package
 
-### Wrong kernel in JupyterLab
+Check that you launched JupyterLab from the active `prompt-eng` environment. If you’re unsure, [stop JupyterLab and start it again](DAILY-START.md), then run the setup test.
 
-- In JupyterLab: "Kernel" → "Change Kernel" → "Python 3 (ipykernel)"
-
-### Import errors for libraries
-
-- Ensure environment is activated: `conda activate prompt-eng`
-- Restart Jupyter: Close browser, `Ctrl + C` in terminal, then `jupyter lab` again
-
-### Platform-Specific Issues
-
-**🪟 Windows**:
-
-- **Permission errors**: Try running PowerShell as Administrator
-- **Path issues**: Your files are in `C:\Users\YourName\courses\prompt-eng`
-
-**🐧 Linux**:
-
-- **Permission errors**: Avoid using `sudo` with conda commands
-- **Missing packages**: Install build tools: `sudo apt install build-essential` (Ubuntu)
-
-**🍎 macOS**:
-
-- **Xcode issues**: Run `xcode-select --install` if you get compiler errors
-- **Chip confusion**: Use Activity Monitor to check if you have Intel or Apple Silicon
-
-### Still stuck?
-
-Don't worry! Programming setup can be tricky. Common fixes:
-
-1. Restart your computer
-2. Make sure you followed each step in order
-3. Copy the error message and paste it into ChatGPT or Claude—they're great at debugging setup issues
-
-<br>
-<br>
+If you still need help, share the command and error in the course Q&A. Remove personal paths, API keys and tokens first.

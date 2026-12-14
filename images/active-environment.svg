@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 218" width="920" height="218" role="img"><title>Example of conda env list with an asterisk on the prompt-eng row.</title>
+<rect x="1" y="1" width="918" height="216" rx="20" fill="#0b151c" stroke="#34505f" stroke-width="1.4"/>
+<rect x="24" y="24" width="872" height="170" rx="15" fill="#10212b" stroke="#34505f" stroke-width="1.4"/>
+<circle cx="52" cy="51" r="5.9" fill="#ff786e"/>
+<circle cx="73" cy="51" r="5.9" fill="#ffbf7c"/>
+<circle cx="94" cy="51" r="5.9" fill="#72d6ab"/>
+<text x="460" y="58" fill="#b6cbd6" font-size="19" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="middle" letter-spacing="0">Terminal</text>
+<path d="M25 78H894" stroke="#34505f" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="53" y="119" fill="#b6cbd6" font-size="22" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">base</text>
+<text x="365" y="119" fill="#b6cbd6" font-size="20" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">…/miniconda3</text>
+<rect x="40" y="135" width="838" height="46" rx="10" fill="#123733" stroke="#73e5ce" stroke-width="2"/>
+<text x="53" y="166" fill="#f3f8fc" font-size="22" font-weight="600" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">prompt-eng</text>
+<text x="288" y="171" fill="#73e5ce" font-size="32" font-weight="700" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">*</text>
+<text x="365" y="165" fill="#f3f8fc" font-size="20" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">…/miniconda3/envs/prompt-eng</text>
+</svg>

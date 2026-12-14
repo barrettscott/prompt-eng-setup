@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 510" width="920" height="510" role="img"><title>Your home folder contains courses. Inside courses, prompt-eng holds six module folders and environment.yml.</title>
+<rect x="1" y="1" width="918" height="508" rx="20" fill="#0b151c" stroke="#34505f" stroke-width="1.4"/>
+<path d="M37 50l14 -12l14 12m-24 -2v15h7v-9h6v9h7V48" stroke="#b6cbd6" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="80" y="59" fill="#f3f8fc" font-size="23" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Your home folder</text>
+<path d="M51 76v19q0 6 6 6h21" stroke="#34505f" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M89 90h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M89 98h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="134" y="108" fill="#f3f8fc" font-size="22" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">courses</text>
+<path d="M103 124v23q0 6 6 6h19" stroke="#34505f" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="135" y="129" width="235" height="49" rx="11" fill="#123733" stroke="#73e5ce" stroke-width="2"/>
+<path d="M151 142h10l4 4h15v18h-29z" stroke="#73e5ce" stroke-width="1.4" fill="#136052" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M151 150h29v14h-29Z" stroke="#73e5ce" stroke-width="1" fill="#73e5ce" stroke-linecap="round" stroke-linejoin="round" />
+<text x="195" y="161" fill="#73e5ce" font-size="23" font-weight="600" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">prompt-eng</text>
+<path d="M166 181V459q0 6 6 6h24" stroke="#34505f" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M166 205q0 6 6 6h24" stroke="#34505f" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M211 201h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M211 209h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="256" y="219" fill="#f3f8fc" font-size="21" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">M01_Setup</text>
+<path d="M166 246q0 6 6 6h24" stroke="#34505f" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M211 242h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M211 250h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="256" y="260" fill="#f3f8fc" font-size="21" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">M02_Core_Prompting_Techniques</text>
+<path d="M166 287q0 6 6 6h24" stroke="#34505f" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M211 283h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M211 291h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="256" y="301" fill="#f3f8fc" font-size="21" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">M03_Production_Prompting</text>
+<path d="M166 328q0 6 6 6h24" stroke="#34505f" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M211 324h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M211 332h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="256" y="342" fill="#f3f8fc" font-size="21" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">M04_Advanced_Prompting</text>
+<path d="M166 369q0 6 6 6h24" stroke="#34505f" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M211 365h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M211 373h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="256" y="383" fill="#f3f8fc" font-size="21" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">M05_Production_Applications</text>
+<path d="M166 410q0 6 6 6h24" stroke="#34505f" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M211 406h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M211 414h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="256" y="424" fill="#f3f8fc" font-size="21" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">M06_Function_Calling</text>
+<path d="M214 451h15l8 8v20h-23z M229 451v8h8 M220 465h11 M220 471h8" stroke="#ffbf7c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="256" y="473" fill="#ffbf7c" font-size="21" font-weight="500" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">environment.yml</text>
+<path d="M380 153h39" stroke="#73e5ce" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="420" cy="153" r="3.5" fill="#73e5ce"/>
+<text x="437" y="160" fill="#73e5ce" font-size="20" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Run the setup commands here</text>
+<path d="M461 465h51" stroke="#ffbf7c" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="513" cy="465" r="3.5" fill="#ffbf7c"/>
+<text x="530" y="472" fill="#ffbf7c" font-size="20" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Conda reads this file in Step 4</text>
+</svg>

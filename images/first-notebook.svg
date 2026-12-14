@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 292" width="920" height="292" role="img"><title>After JupyterLab opens, open M01_Setup and double-click M01A_Setup_Test.ipynb.</title>
+<rect x="1" y="1" width="918" height="290" rx="20" fill="#0b151c" stroke="#34505f" stroke-width="1.4"/>
+<rect x="24" y="24" width="872" height="244" rx="13" fill="#10212b" stroke="#34505f" stroke-width="1.4"/>
+<path d="M25 79h870 M353 80v187" stroke="#34505f" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="50" cy="52" r="5.8" fill="#ff786e"/>
+<circle cx="71" cy="52" r="5.8" fill="#ffbf7c"/>
+<circle cx="92" cy="52" r="5.8" fill="#72d6ab"/>
+<text x="460" y="59" fill="#f3f8fc" font-size="20" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="middle" letter-spacing="0">JupyterLab</text>
+<text x="51" y="122" fill="#b6cbd6" font-size="20" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Course folders</text>
+<rect x="45" y="143" width="278" height="51" rx="10" fill="#152b37" stroke="#34505f" stroke-width="1.4"/>
+<path d="M63 157h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M63 165h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="109" y="176" fill="#8dcdff" font-size="22" font-weight="500" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">M01_Setup</text>
+<path d="M63 214h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M63 222h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="109" y="232" fill="#b6cbd6" font-size="21" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">M02_…</text>
+<path d="M327 169H389m-7 -7l7 7 -7 7" stroke="#73e5ce" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="405" y="122" fill="#b6cbd6" font-size="20" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Inside M01_Setup</text>
+<rect x="396" y="143" width="477" height="51" rx="10" fill="#123733" stroke="#73e5ce" stroke-width="2"/>
+<path d="M416 157h23v24h-23z M421 162h13v14h-13z" stroke="#ffbf7c" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="456" y="176" fill="#f3f8fc" font-size="21" font-weight="500" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">M01A_Setup_Test.ipynb</text>
+<path d="M416 212h23v24h-23z M421 217h13v14h-13z" stroke="#ffbf7c" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="456" y="231" fill="#b6cbd6" font-size="21" font-weight="500" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">M01B_OpenAI_Setup.ipynb</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 272" width="920" height="272" role="img"><title>Leave the terminal running. JupyterLab opens in the browser with the course folders on the left.</title>
+<rect x="1" y="1" width="918" height="270" rx="20" fill="#0b151c" stroke="#34505f" stroke-width="1.4"/>
+<rect x="22" y="23" width="415" height="226" rx="13" fill="#10212b" stroke="#34505f" stroke-width="1.4"/>
+<circle cx="45" cy="47" r="5" fill="#ff786e"/>
+<circle cx="64" cy="47" r="5" fill="#ffbf7c"/>
+<circle cx="83" cy="47" r="5" fill="#72d6ab"/>
+<text x="229" y="55" fill="#f3f8fc" font-size="20" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="middle" letter-spacing="0">Terminal</text>
+<path d="M22 74h415" stroke="#34505f" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="482" y="23" width="415" height="226" rx="13" fill="#10212b" stroke="#34505f" stroke-width="1.4"/>
+<circle cx="505" cy="47" r="5" fill="#ff786e"/>
+<circle cx="524" cy="47" r="5" fill="#ffbf7c"/>
+<circle cx="543" cy="47" r="5" fill="#72d6ab"/>
+<text x="689" y="55" fill="#f3f8fc" font-size="20" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="middle" letter-spacing="0">JupyterLab</text>
+<path d="M482 74h415" stroke="#34505f" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="43" y="123" fill="#f3f8fc" font-size="22" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">(prompt-eng) % jupyter lab</text>
+<circle cx="54" cy="166" r="6" fill="#73e5ce"/>
+<text x="75" y="173" fill="#73e5ce" font-size="21" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Jupyter Server running</text>
+<text x="43" y="217" fill="#b6cbd6" font-size="20" font-weight="400" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Leave this window open</text>
+<path d="M443 137H475m-7 -7l7 7 -7 7" stroke="#73e5ce" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M505 104h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M505 112h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="550" y="121" fill="#f3f8fc" font-size="18" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">M01_Setup</text>
+<path d="M505 152h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M505 160h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="550" y="169" fill="#f3f8fc" font-size="18" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">M02_Core_Prompting_Techniques</text>
+<path d="M505 200h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M505 208h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="550" y="217" fill="#f3f8fc" font-size="18" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">M03_Production_Prompting</text>
+</svg>
