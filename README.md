@@ -82,7 +82,7 @@ Look for **six module folders** and **`environment.yml`** together. Other files 
 
 ![Your home folder contains courses, then prompt-eng. Inside prompt-eng are M01_Setup through M06_Function_Calling and environment.yml.](images/course-folders.svg)
 
-If you see another `prompt-eng` folder instead, check where the ZIP was unpacked. The commands below assume the path is `courses/prompt-eng/environment.yml` inside your home folder.
+See another `prompt-eng` folder instead? [Check where the ZIP was unpacked](#conda-cant-find-environmentyml).
 
 ## Step 3: Install Conda
 
@@ -109,16 +109,18 @@ Miniconda includes Conda. Follow the download and installation instructions for 
 | Your computer | What to do next |
 | --- | --- |
 | **Linux** | Allow the installer to initialize your shell. Close Terminal and reopen it. |
-| **Windows** | Open **Anaconda Prompt** from Start. Run the command below once. Then close and reopen **PowerShell**. |
+| **Windows** | Set up **PowerShell** from **Anaconda Prompt** as shown below. |
 | **Mac** | Quit Terminal completely and reopen it. |
 
-**Windows only** · Run this in Anaconda Prompt to enable Conda in PowerShell.
+**Windows only** · Open **Anaconda Prompt** from Start. Run the first command there.
+
+![Run conda init powershell in Anaconda Prompt. Then reopen PowerShell to run conda --version.](images/windows-shells.svg)
 
 ~~~text
 conda init powershell
 ~~~
 
-In the new terminal window, check again.
+**All platforms** · Check the version in your reopened terminal. On Windows, use **PowerShell**.
 
 ```text
 conda --version
@@ -156,11 +158,7 @@ conda env create -f environment.yml
 
 The `-f` tells Conda to read the file that follows it. If Conda asks for confirmation, review the prompt before you continue.
 
-While it installs, here’s what you’re getting.
-
-- **Python** runs the code in each notebook.
-- **JupyterLab** lets you open and run notebooks in your browser.
-- **The OpenAI Python SDK** lets your Python code call the OpenAI API.
+![Conda reads environment.yml to install Python to run your code, JupyterLab to open notebooks in a browser, and the OpenAI Python SDK to make API calls.](images/environment-contents.svg)
 
 Wait for the command prompt to return before continuing.
 
@@ -186,11 +184,15 @@ Look for the **asterisk** on the **`prompt-eng`** row. That’s the active envir
 jupyter lab
 ```
 
-JupyterLab opens in your browser. **Leave the terminal running** while you use the notebooks.
+JupyterLab opens in a **browser tab**. Leave Terminal or PowerShell open while you work.
 
-In the file browser on the left, double-click **M01_Setup**. Then double-click **M01A_Setup_Test.ipynb**.
+In the file browser on the left, double-click **M01_Setup**.
 
-![In JupyterLab, open M01_Setup and then M01A_Setup_Test.ipynb.](images/first-notebook.svg)
+![JupyterLab in a browser tab with the M01_Setup folder outlined on the left and the Launcher on the right.](images/jupyterlab-browser.png)
+
+Double-click **M01A_Setup_Test.ipynb**. You’ll see **M01A: Setup Test** on the right.
+
+![M01A_Setup_Test.ipynb selected in the file browser, with the M01A Setup Test notebook open on the right.](images/setup-notebook.png)
 
 **You’re ready for M01A.** Run the setup test with that lesson. M01B walks you through setting up an OpenAI API key if you plan to make API calls locally.
 
@@ -206,7 +208,11 @@ Close and reopen your terminal. On Windows, try `conda --version` in **Anaconda 
 
 ### Conda can't find environment.yml
 
-Run `ls` on macOS or Linux, or `dir` in Windows PowerShell. If you don’t see `environment.yml` beside the module folders, [return to the course folder](#step-4-create-your-course-environment). Check where you unpacked the ZIP before trying again.
+Run `ls` on macOS or Linux, or `dir` in Windows PowerShell. Look for `environment.yml` beside the module folders.
+
+![If you see another prompt-eng folder, look inside it. In the course folder, M01_Setup and environment.yml appear together.](images/nested-folder.svg)
+
+If you see another `prompt-eng` folder, look inside it. The setup and daily commands expect `courses/prompt-eng/environment.yml` in your home folder. Check the [folder layout](#check-your-folder), then [return to the course folder](#step-4-create-your-course-environment).
 
 ### The environment already exists
 

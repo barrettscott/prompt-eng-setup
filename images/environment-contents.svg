@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 288" width="920" height="288" role="img"><title>Conda uses environment.yml to install Python for notebook code, JupyterLab for the browser interface and the OpenAI Python SDK for API calls.</title>
+<rect x="1" y="1" width="918" height="286" rx="20" fill="#0b151c" stroke="#34505f" stroke-width="1.4"/>
+<rect x="24" y="84" width="270" height="120" rx="15" fill="#10212b" stroke="#34505f" stroke-width="1.4"/>
+<path d="M143 103h21l11 11v28h-32z M164 103v11h11 M150 121h17 M150 128h11" stroke="#ffbf7c" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="159" y="179" fill="#ffbf7c" font-size="22" font-weight="600" font-family="Menlo,Consolas,monospace" text-anchor="middle" letter-spacing="0">environment.yml</text>
+<path d="M295 144H331 M331 58V230" stroke="#73e5ce" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M331 58H374m-7 -7l7 7 -7 7" stroke="#73e5ce" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="388" y="21" width="510" height="74" rx="12" fill="#10212b" stroke="#34505f" stroke-width="1.4"/>
+<path d="M420 47l-11 11 11 11m16 -22l11 11-11 11m-5 -24l-6 26" stroke="#8dcdff" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="468" y="52" fill="#f3f8fc" font-size="21" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Python</text>
+<text x="468" y="79" fill="#b6cbd6" font-size="19" font-weight="400" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Runs the code in your notebooks.</text>
+<path d="M331 144H374m-7 -7l7 7 -7 7" stroke="#73e5ce" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="388" y="107" width="510" height="74" rx="12" fill="#10212b" stroke="#34505f" stroke-width="1.4"/>
+<rect x="410" y="130" width="36" height="29" rx="4" fill="#0b151c" stroke="#8dcdff" stroke-width="2"/>
+<path d="M410 139h36m-24 0v20" stroke="#8dcdff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="416" cy="135" r="1.5" fill="#8dcdff"/>
+<text x="468" y="138" fill="#f3f8fc" font-size="21" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">JupyterLab</text>
+<text x="468" y="165" fill="#b6cbd6" font-size="19" font-weight="400" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Opens your notebooks in a browser.</text>
+<path d="M331 230H374m-7 -7l7 7 -7 7" stroke="#73e5ce" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="388" y="193" width="510" height="74" rx="12" fill="#10212b" stroke="#34505f" stroke-width="1.4"/>
+<path d="M410 222H444m-7 -7l7 7 -7 7" stroke="#8dcdff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M444 238h-34m8 -7l-8 7 8 7" stroke="#8dcdff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="468" y="224" fill="#f3f8fc" font-size="21" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">OpenAI Python SDK</text>
+<text x="468" y="251" fill="#b6cbd6" font-size="19" font-weight="400" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Lets your Python code call the OpenAI API.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 188" width="920" height="188" role="img"><title>Windows setup. Run conda init powershell in Anaconda Prompt, then check conda --version in a newly opened PowerShell window.</title>
+<rect x="1" y="1" width="918" height="186" rx="20" fill="#0b151c" stroke="#34505f" stroke-width="1.4"/>
+<rect x="22" y="24" width="408" height="140" rx="14" fill="#10212b" stroke="#34505f" stroke-width="1.4"/>
+<path d="M23 84h406" stroke="#34505f" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="43" y="40" width="37" height="29" rx="5" fill="#196253" stroke="none" stroke-width="1.4"/>
+<path d="M50 47l7 7-7 7M62 61h10" stroke="#f3f8fc" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="95" y="62" fill="#f3f8fc" font-size="22" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Anaconda Prompt</text>
+<path d="M381 54h10" stroke="#b6cbd6" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M407 54h10" stroke="#b6cbd6" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M412 49v10" stroke="#b6cbd6" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="46" y="134" fill="#b6cbd6" font-size="22" font-weight="500" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">&gt;</text>
+<text x="75" y="134" fill="#73e5ce" font-size="22" font-weight="500" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">conda init powershell</text>
+<rect x="490" y="24" width="408" height="140" rx="14" fill="#10212b" stroke="#34505f" stroke-width="1.4"/>
+<path d="M491 84h406" stroke="#34505f" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="511" y="40" width="37" height="29" rx="5" fill="#285f9d" stroke="none" stroke-width="1.4"/>
+<path d="M518 47l7 7-7 7M530 61h10" stroke="#f3f8fc" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="563" y="62" fill="#f3f8fc" font-size="22" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Reopen PowerShell</text>
+<path d="M849 54h10" stroke="#b6cbd6" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M875 54h10" stroke="#b6cbd6" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M880 49v10" stroke="#b6cbd6" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="514" y="134" fill="#b6cbd6" font-size="22" font-weight="500" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">&gt;</text>
+<text x="543" y="134" fill="#73e5ce" font-size="22" font-weight="500" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">conda --version</text>
+<path d="M441 95H478m-7 -7l7 7 -7 7" stroke="#73e5ce" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -22,9 +22,13 @@ conda activate prompt-eng
 jupyter lab
 ~~~
 
-![Keep Terminal running while JupyterLab opens in your browser. The module folders are on the left.](images/daily-lab.svg)
+JupyterLab opens in a **browser tab**. Leave Terminal or PowerShell open while you work.
 
-Open your module on the left, then double-click the notebook you want to work on. [Browser didn’t open?](README.md#jupyterlab-didnt-open-in-my-browser)
+Double-click your module folder on the left, then double-click the notebook you want. The example below shows **M01_Setup**.
+
+![JupyterLab in a browser tab with the M01_Setup folder outlined on the left and the Launcher on the right.](images/jupyterlab-browser.png)
+
+[Browser didn’t open?](README.md#jupyterlab-didnt-open-in-my-browser)
 
 ## When finished
 

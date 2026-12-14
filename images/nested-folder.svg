@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 256" width="920" height="256" role="img"><title>Check your folder. If you see another prompt-eng folder, look inside. The right folder contains both M01_Setup and environment.yml.</title>
+<rect x="1" y="1" width="918" height="254" rx="20" fill="#0b151c" stroke="#34505f" stroke-width="1.4"/>
+<rect x="23" y="22" width="407" height="212" rx="14" fill="#10212b" stroke="#34505f" stroke-width="1.4"/>
+<circle cx="55" cy="54" r="13" fill="#ffbf7c"/>
+<path d="M55 47v8m0 5v.3" stroke="#0b151c" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="81" y="61" fill="#ffbf7c" font-size="22" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">One level too high</text>
+<path d="M24 85h405" stroke="#34505f" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M49 107h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M49 115h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="95" y="125" fill="#f3f8fc" font-size="22" font-weight="500" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">prompt-eng</text>
+<path d="M63 138v19q0 6 6 6h18" stroke="#b6cbd6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100 153h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100 161h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="144" y="171" fill="#f3f8fc" font-size="22" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">prompt-eng</text>
+<text x="100" y="210" fill="#ffbf7c" font-size="19" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Look inside this folder</text>
+<rect x="490" y="22" width="407" height="212" rx="14" fill="#10212b" stroke="#34505f" stroke-width="1.4"/>
+<circle cx="522" cy="54" r="13" fill="#73e5ce"/>
+<path d="M516 54l4 4 8-9" stroke="#0b151c" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="548" y="61" fill="#73e5ce" font-size="22" font-weight="600" font-family="Arial,Helvetica,sans-serif" text-anchor="start" letter-spacing="0">Course folder</text>
+<path d="M491 85h405" stroke="#34505f" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M516 107h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M516 115h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="562" y="125" fill="#f3f8fc" font-size="22" font-weight="500" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">prompt-eng</text>
+<path d="M530 138v19q0 6 6 6h18" stroke="#b6cbd6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M567 153h10l4 4h15v18h-29z" stroke="#8dcdff" stroke-width="1.4" fill="#245675" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M567 161h29v14h-29Z" stroke="#8dcdff" stroke-width="1" fill="#8dcdff" stroke-linecap="round" stroke-linejoin="round" />
+<text x="611" y="171" fill="#f3f8fc" font-size="21" font-weight="400" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">M01_Setup</text>
+<path d="M530 157v42q0 6 6 6h18" stroke="#b6cbd6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M570 191h15l8 8v19h-23z M585 191v8h8 M576 205h10 M576 211h7" stroke="#ffbf7c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="611" y="213" fill="#73e5ce" font-size="21" font-weight="500" font-family="Menlo,Consolas,monospace" text-anchor="start" letter-spacing="0">environment.yml</text>
+<path d="M441 163H478m-7 -7l7 7 -7 7" stroke="#73e5ce" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
